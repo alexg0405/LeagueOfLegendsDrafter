@@ -1,15 +1,15 @@
 {
   "schema": "nexus_public_meta_manifest_v1",
   "patch": "16.24",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "metaUrl": "publicMetaStatsSeed.json",
   "synergyUrl": "publicSynergyStatsSeed.json",
   "rankFilter": "emerald_plus",
-  "roleBaseCount": 335,
-  "counterCount": 10208,
+  "roleBaseCount": 334,
+  "counterCount": 10491,
   "synergyCount": 0,
   "buildsUrl": "buildPathsSeed.json",
   "buildsPatch": "16.24",
-  "buildsUpdatedAt": "2026-12-16",
+  "buildsUpdatedAt": "2026-12-17",
   "buildCount": 865
 }
